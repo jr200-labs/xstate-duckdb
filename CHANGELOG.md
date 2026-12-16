@@ -1,5 +1,16 @@
 # Changelog
 
+## [2.0.4](https://github.com/jr200-labs/xstate-duckdb/compare/v2.0.3...v2.0.4) (2026-12-16)
+
+
+### Bug Fixes
+
+* **deps:** update all non-major dependencies ([#189](https://github.com/jr200-labs/xstate-duckdb/issues/189)) ([1a96aa8](https://github.com/jr200-labs/xstate-duckdb/commit/1a96aa833bea00460f33acc8cf73d4f6da405606))
+* **deps:** update dependency jr200-labs/github-action-templates to shared-v0.1.142 ([#193](https://github.com/jr200-labs/xstate-duckdb/issues/193)) ([8f009a4](https://github.com/jr200-labs/xstate-duckdb/commit/8f009a41fb75c55b1ffe0556d998d8acbf59e749))
+* **deps:** update dependency jr200-labs/github-action-templates to shared-v0.1.98 ([#190](https://github.com/jr200-labs/xstate-duckdb/issues/190)) ([a023f85](https://github.com/jr200-labs/xstate-duckdb/commit/a023f857c3069620afb4a07572acc3c0ca9deb46))
+* **deps:** update github-actions ([#194](https://github.com/jr200-labs/xstate-duckdb/issues/194)) ([187a4d8](https://github.com/jr200-labs/xstate-duckdb/commit/187a4d8c8f2aa9b419ce205bd7db522bbe6c16a6))
+* **deps:** update peter-evans/create-pull-request action to v8.1.2 ([#191](https://github.com/jr200-labs/xstate-duckdb/issues/191)) ([722eebb](https://github.com/jr200-labs/xstate-duckdb/commit/722eebb4c89edaab9db73b3bdb4111c477715c6a))
+
 ## [2.0.3](https://github.com/jr200-labs/xstate-duckdb/compare/v2.0.2...v2.0.3) (2026-11-06)
 
 
