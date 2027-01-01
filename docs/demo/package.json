@@ -12,7 +12,7 @@
   "dependencies": {
     "@jr200-labs/xstate-duckdb": "workspace:*",
     "@xstate/react": "^6.1.0",
-    "js-yaml": "^5.6.1",
+    "js-yaml": "^5.7.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "xstate": "^5.33.5",
@@ -25,11 +25,11 @@
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "@tailwindcss/postcss": "^4.3.5",
-    "@vitejs/plugin-react": "^6.3.1",
+    "@vitejs/plugin-react": "^6.4.0",
     "postcss": "^8.5.35",
     "tailwindcss": "^4.3.5",
     "typescript": "^7.1.2",
-    "vite": "^8.4.5",
+    "vite": "^8.4.6",
     "vite-plugin-wasm": "^3.6.0"
   }
 }
